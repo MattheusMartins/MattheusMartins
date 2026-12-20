@@ -3,7 +3,7 @@
 ### Formações
 - 🎓 Especialização em Controladoria e Finanças\
      Centro Universitário Senac\
-     2025 - 2025
+     Concluído 2025
 
 - 🎓 Tecnologia em Gestão Financeira\
      Universidade Nove de Julho\
